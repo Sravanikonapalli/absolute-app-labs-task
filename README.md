@@ -1,70 +1,92 @@
-# Getting Started with Create React App
+# React Role-Based Task Management System
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+##  Project Overview
 
-## Available Scripts
+This is a **Role-Based Task Management System** built using **React**. The application supports two roles: **Admin** and **User**. It allows admins to create and assign tasks to users, while users can view and complete the tasks assigned to them. All data is stored using **localStorage**
 
-In the project directory, you can run:
 
-### `npm start`
+---
+## Github and live URLs
+- GitHub :
+- Frontend : 
+--------
+##  Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+###  Authentication
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+* Login using **Username & Password**
+* Role selection: **Admin / User**
+* Role-based redirection after login
 
-### `npm test`
+### Admin Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+* Create tasks (To-Do items)
+* Assign tasks to users
+* View all tasks
+* Drag & Drop tasks to reassign users
 
-### `npm run build`
+### User Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+* View only tasks assigned to them
+* Mark tasks as **Completed**
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Storage
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+* Users and tasks are stored in **localStorage**
 
-### `npm run eject`
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Technologies Used
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+* React
+* Context API (Authentication)
+* react-dnd (Drag & Drop)
+* HTML5 Backend
+* CSS
+* localStorage
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Default Login Credentials
 
-## Learn More
+### Admin
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```
+Username: admin
+Password: admin123
+Role: Admin
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Users
 
-### Code Splitting
+```
+Username: user1 | user2
+Password: user123
+Role: User
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+## Start the project:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```
+npm start
+```
 
-### Making a Progressive Web App
+6. Open browser:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```
+http://localhost:3000
+```
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-### Deployment
+## Key Concepts Used
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+* React Hooks (`useState`, `useEffect`, `useContext`)
+* Role-based conditional rendering
+* Drag and Drop using `react-dnd`
+* State synchronization with localStorage
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
