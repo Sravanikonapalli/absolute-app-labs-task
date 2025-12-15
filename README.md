@@ -7,9 +7,10 @@ This is a **Role-Based Task Management System** built using **React**. The appli
 
 ---
 ## Github and live URLs
-- GitHub :
-- Frontend : 
---------
+- GitHub : https://github.com/Sravanikonapalli/absolute-app-labs-task.git
+- Frontend : https://absolute-app-labs-task.vercel.app/
+
+----
 ##  Features
 
 ###  Authentication
@@ -45,8 +46,6 @@ This is a **Role-Based Task Management System** built using **React**. The appli
 * CSS
 * localStorage
 
----
-
 ## Default Login Credentials
 
 ### Admin
@@ -65,22 +64,17 @@ Password: user123
 Role: User
 ```
 
----
-
 ## Start the project:
 
 ```
 npm start
 ```
 
-6. Open browser:
+## Open browser:
 
 ```
 http://localhost:3000
 ```
-
----
-
 
 ## Key Concepts Used
 
@@ -88,5 +82,3 @@ http://localhost:3000
 * Role-based conditional rendering
 * Drag and Drop using `react-dnd`
 * State synchronization with localStorage
-
----
